@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">مختبر الموارد</string>
+
+    <string name="welcome_message">
+        مرحباً بك في موارد أندرويد
+    </string>
+
+    <string name="click_me">
+        اضغط هنا
+    </string>
+</resources>

@@ -1,0 +1,6 @@
+<resources>
+    <color name="screen_background">#F4FDF4</color> <!-- Light Greenish tint for Arabic demo -->
+    <color name="main_text">#171C17</color>
+    <color name="button_background">#4F664F</color>
+    <color name="button_text">#FFFFFF</color>
+</resources>

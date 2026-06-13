@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Resources Lab</string>
+    <string name="welcome_message">
+        Welcome to Android Resources
+    </string>
+    <string name="click_me">
+        Click Me
+    </string>
+</resources>
